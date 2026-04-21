@@ -16,7 +16,7 @@
         "@netlify/blobs": "^10.7.4",
         "@netlify/functions": "^5.1.5",
         "@tailwindcss/vite": "^4.1.16",
-        "astro": "^6.0.0",
+        "astro": "^6.1.8",
         "blobshape": "^1.0.0",
         "marked": "^17.0.0",
         "marked-shiki": "^1.2.1",
